@@ -3,14 +3,14 @@
 ### Video 3 : [Video 3](https://youtu.be/8WEBg24ykiY)
 ### Video 4 : [Video 4](https://youtu.be/6vu9BVDaY-s)
 ### Video 5 : [Video 5](https://youtu.be/WgV8v9qxMFQ)
-### Video 6 :
-### Video 7 :
-### Video 8 :
-### Video 9 :
-### Video 10 :
-### Video 11 :
-### Video 12 :
-### Video 13 :
-### Video 14 :
-### Video 15 :
+### Video 6 : [Video 6](https://youtu.be/vF0QBA-fgEI)
+### Video 7 : [Video 7](https://youtu.be/n0SEuNDq4Vo)
+### Video 8 : [Video 8](https://youtu.be/kBd7BhiLSKg)
+### Video 9 : [Video 9](https://youtu.be/ME6cbKM_e3Y)
+### Video 10 : [Video 10](https://youtu.be/igWHgP8n2Lc)
+### Video 11 : [Video 11](https://youtu.be/Dx9I7oNw1u4)
+### Video 12 : [Video 12](https://youtu.be/uV9Gz3zzR-4)
+### Video 13 : [Video 13](https://youtu.be/_436F0Tqxy0)
+### Video 14 : [Video 14](https://youtu.be/Neo1dcAddtk)
+### Video 15 : [Video 15](https://youtu.be/g_gOax4z0fc)
 ### Video 16 : [Video 16](https://youtu.be/qLCZ10QVOGQ)
