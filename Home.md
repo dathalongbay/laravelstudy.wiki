@@ -14,3 +14,8 @@
 ### Video 14 : [Video 14](https://youtu.be/Neo1dcAddtk)
 ### Video 15 : [Video 15](https://youtu.be/g_gOax4z0fc)
 ### Video 16 : [Video 16](https://youtu.be/qLCZ10QVOGQ)
+### Video 17 : [Video 17](https://youtu.be/PeRTQLqWSXA)
+### [Video 18](https://youtu.be/nuWflDtgSTc)
+### [Video 19](https://youtu.be/F4dpbbAy8JE)
+
+### [Video 21](https://youtu.be/Q_tOP01caMQ)
